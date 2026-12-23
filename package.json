@@ -1,0 +1,28 @@
+{
+  "name": "belajar-typescript-dasar",
+  "version": "1.0.0",
+  "description": "Belajar TypeScript Dasar",
+  "license": "ISC",
+  "author": "Palupi Fitria Ningrum",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "transform": {
+      "^.+\\.[t|j]sx?$": "babel-jest"
+    }
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.21",
+    "@babel/preset-env": "^7.29.20",
+    "@babel/preset-typescript": "^7.29.17",
+    "@jest/globals": "^30.5.2",
+    "@types/jest": "^30.0.0",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
+    "typescript": "^5.9.3"
+  }
+}
