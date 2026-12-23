@@ -1,2 +1,2 @@
 # Belajar-TypeScript
-Marathon TypeScript
+Marathon TypeScript Sebelum Magang
