@@ -1,0 +1,15 @@
+Jest dipakai buat nguji/testing kode yang udah dibuat itu bener ga
+ini macam2nya:
+Matcher	Kegunaan
+toBe() = Membandingkan nilai secara ketat
+toEqual() = Membandingkan isi object/array
+toBeTruthy() = Memastikan nilai truthy
+toBeFalsy() = Memastikan nilai falsy
+toBeNull() = Memastikan nilai null
+toBeDefined() = Memastikan nilai bukan undefined
+toBeUndefined() = Memastikan nilai undefined
+toContain() = Memeriksa keberadaan elemen
+toMatch() = Memeriksa pola string
+toBeGreaterThan() = Memastikan lebih besar
+toBeLessThan() = Memastikan lebih kecil
+toThrow() = Memeriksa error
