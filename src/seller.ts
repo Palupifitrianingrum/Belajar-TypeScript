@@ -3,5 +3,5 @@ export interface Seller {
   name: string;
   address?: string;
   readonly nib: string;
-  readonly npwp?: string;
+  readonly npwp?: string; //misal mau dibikin optional
 }

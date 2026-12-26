@@ -1,4 +1,6 @@
 import type { Seller } from "../src/seller";
+import type { Employee, Manager } from "../src/employee";
+import type { Person } from "../src/person";
 
 describe("Interface", function () {
   it("should support in typescript ", function () {
@@ -49,6 +51,68 @@ describe("Interface", function () {
       name: "Palupi",
       address: "Indonesia",
     };
+
+    expect(subMap["name"]).toBe("Palupi");
+    expect(subMap["address"]).toBe("Indonesia");
+  });
+
+  it("should support extends interface", function () {
+    const employee: Employee = {
+      id: "1",
+      name: "Palupi",
+      division: "IT",
+    };
+
+    console.info(employee);
+
+    const manager: Manager = {
+      id: "2",
+      name: "Fitria",
+      division: "Marketing",
+      numberOfEmployee: 3,
+    };
+
+    console.info(manager);
+  });
+
+  it("should support function in interface", function () {
+    const person: Person = {
+      name: "Palupi",
+      sayHello: function (name: string): string {
+        return `Hello ${name}, my name is ${this.name}`;
+      },
+    };
+
+    console.info(person.sayHello("Palupi"));
+  });
+
+  it("should support intersection types", function () {
+    interface HasName {
+      name: string;
+    }
+
+    interface HasId {
+      id: string;
+    }
+
+    type Domain = HasId & HasName;
+
+    const domain: Domain = {
+      id: "1",
+      name: "Palupi",
+    };
+
+    console.info(domain);
+  });
+
+  it("should support type assertions", function () {
+    const person: any = {
+      name: "Palupi",
+      age: 30,
+    };
+
+    const person2: Person = person as Person;
+    console.info(person2);
   });
 });
 
